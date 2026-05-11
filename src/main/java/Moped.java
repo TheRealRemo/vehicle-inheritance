@@ -1,0 +1,16 @@
+public class Moped extends Vehicle{
+    private int maxWeight;
+
+    public int getMaxWeight() {
+        return maxWeight;
+    }
+
+    public void setMaxWeight(int maxWeight) {
+        this.maxWeight = maxWeight;
+    }
+
+    //method
+    public void ride(){
+        System.out.println("Vroom");
+    }
+}
